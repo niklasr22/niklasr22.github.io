@@ -2,247 +2,83 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Niklas Rousset</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f0f2f5;
-      color: #111827;
-      padding: 0;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: auto;
-      padding: 4rem 1.5rem;
-    }
-
-    h1 {
-      font-size: 3rem;
-      font-weight: 700;
-      margin-bottom: 5rem;
-      text-align: center;
-    }
-
-    .subtitle {
-      text-align: center;
-      font-size: 1.125rem;
-      color: #6b7280;
-      margin-bottom: 4rem;
-    }
-
-    .card {
-      background: white;
-      border-radius: 1.25rem;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
-      padding: 2rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .card h2 {
-      font-size: 1.75rem;
-      margin-bottom: 1.5rem;
-      margin-top: 0;
-      border-bottom: 2px solid #e5e7eb;
-      padding-bottom: 0.5rem;
-    }
-
-    .app-section {
-      display: flex;
-      gap: 1.5rem;
-      align-items: center;
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .app-section:not(:last-child) {
-      margin-bottom: 1.5rem;
-    }
-
-    .app-logo {
-      width: 64px;
-      height: 64px;
-      border-radius: 0.9rem;
-      flex-shrink: 0;
-    }
-
-    .app-content h3 {
-      font-size: 1.375rem;
-      margin: 0;
-    }
-
-    .app-content p {
-      margin-top: 0.25rem;
-      color: #4b5563;
-    }
-
-    .repos {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .repo-card {
-      background: #f9fafb;
-      border: 1px solid #e5e7eb;
-      border-radius: 0.75rem;
-      padding: 1.25rem;
-      transition: transform 0.2s ease;
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .repo-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
-    }
-
-    .repo-card h4 {
-      margin: 0 0 0.5rem 0;
-      font-size: 1.125rem;
-    }
-
-    .repo-card p {
-      margin: 0;
-      color: #4b5563;
-    }
-
-    .button {
-      display: inline-block;
-      background-color: #111827;
-      color: white;
-      padding: 0.75rem 1.5rem;
-      border-radius: 0.5rem;
-      text-align: center;
-      text-decoration: none;
-      font-weight: 500;
-      margin: 2rem auto 0;
-    }
-
-    .button:hover {
-      background-color: #1f2937;
-    }
-
-    .center {
-      text-align: center;
-    }
-
-    .socials {
-      display: flex;
-      justify-content: center;
-      gap: 2rem;
-      margin-top: 3rem;
-    }
-
-    .socials a {
-      display: inline-block;
-      width: 40px;
-      height: 40px;
-      transition: opacity 0.2s;
-    }
-
-    .socials a:hover {
-      opacity: 0.75;
-    }
-
-    .socials img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-  </style>
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-  <div class="container">
-    <header>
-      <h1>Niklas Rousset</h1>
-    </header>
+  <h1>Niklas Rousset</h1>
 
-    <section class="card">
-      <h2>Published Apps</h2>
+  <h2>Apps</h2>
+  <ul>
+    <li class="app">
+      <img src="./imgs/brightintosh.webp" alt="">
       <div>
-        <a href="https://brightintosh.de" class="app-section">
-          <img src="./imgs/brightintosh.webp" alt="Brightintosh Logo" class="app-logo">
-          <div class="app-content">
-            <h3>Brightintosh</h3>
-            <p>A macOS utility that allows you to increase the maximum brightness of your MacBook Pro.</p>
-          </div>
-        </a>
-        <a href="https://apps.apple.com/us/app/limeat/id6504693236" class="app-section">
-          <img src="./imgs/limeat.webp" alt="LiMeat Logo" class="app-logo">
-          <div class="app-content">
-            <h3>LiMeat</h3>
-            <p>A fun app to track meat consumption.</p>
-          </div>
-        </a>
-        <a href="https://weightlens.by-rousset.de" class="app-section">
-          <img src="https://weightlens.by-rousset.de/images/icon_thin.svg" alt="WeightLens Logo" class="app-logo">
-          <div class="app-content">
-            <h3>WeightLens</h3>
-            <p>An iOS app to scan displays of non smart body scales to track body weight with Apple Health.</p>
-          </div>
-        </a>
+        <a href="https://brightintosh.de">BrightIntosh</a>
+        <p>Increases the maximum brightness of your MacBook Pro.</p>
       </div>
-    </section>
-
-    <section class="card">
-      <h2>Some GitHub Repositories</h2>
-      <div class="repos" id="repos"></div>
-      <div class="center">
-        <a class="button" href="https://github.com/niklasr22" target="_blank">View More on GitHub</a>
+    </li>
+    <li class="app">
+      <img src="./imgs/limeat.webp" alt="">
+      <div>
+        <a href="https://apps.apple.com/us/app/limeat/id6504693236">LiMeat</a>
+        <p>A fun app to track meat consumption.</p>
       </div>
-    </section>
-
-    <section class="card">
-      <h2>Socials</h2>
-      <div class="socials">
-        <a href="https://de.linkedin.com/in/niklas-rousset-3a841623b" target="_blank">
-          <img src="./imgs/in_logo.png" alt="LinkedIn">
-        </a>
-        <a href="https://x.com/niklas_r22" target="_blank">
-          <img src="./imgs/x_logo.svg" alt="X">
-        </a>
+    </li>
+    <li class="app">
+      <img src="./imgs/weightlens.webp" alt="">
+      <div>
+        <a href="https://weightlens.by-rousset.de">WeightLens</a>
+        <p>Scans your body scale's display and logs to Apple Health.</p>
       </div>
-    </section>
-
-    <section>
-      <div class="center">
-        <a href="./privacy_policy.html" class="button">Privacy Policy / Datenschutzerklärung</a>
-        <a href="./legal_notice.html" class="button">Legal Notice / Impressum</a>
+    </li>
+    <li class="app">
+      <img src="./imgs/couponalert.webp" alt="">
+      <div>
+        <a href="https://couponalert.app">CouponAlert</a>
+        <p>Keeps your coupons and reminds you before they expire.</p>
       </div>
-    </section>
-  </div>
+    </li>
+    <li class="app">
+      <img src="./imgs/bikeprep.webp" alt="">
+      <div>
+        <a href="https://bikeprep.app">BikePrep</a>
+        <p>Tells you when to lube or replace your bike chain.</p>
+      </div>
+    </li>
+  </ul>
 
-  <script>
-    async function fetchRepos() {
-      try {
-        const res = await fetch("https://api.github.com/users/niklasr22/repos?sort=updated");
-        const data = await res.json();
-        const sorted = data.sort((a, b) => b.stargazers_count - a.stargazers_count);
-        const topRepos = sorted.slice(0, 3);
+  <h2>Open source</h2>
+  <ul>
+    <li>
+      <a href="https://github.com/niklasr22/BrightIntosh">BrightIntosh</a>
+      <p>The source code of the app above.</p>
+    </li>
+    <li>
+      <a href="https://github.com/niklasr22/rpi5-ws2812">rpi5-ws2812</a>
+      <p>Control WS2812 LEDs with a Raspberry Pi 5.</p>
+    </li>
+    <li>
+      <a href="https://github.com/niklasr22/streamdeck-controls">streamdeck-controls</a>
+      <p>A small framework to build Stream Deck apps without the official software.</p>
+    </li>
+  </ul>
 
-        const repoContainer = document.getElementById("repos");
-        topRepos.forEach(repo => {
-          const card = document.createElement("a");
-          card.className = "repo-card";
-          card.href = repo.html_url;
-          card.target = "_blank";
-          card.innerHTML = `
-            <h4>${repo.name}</h4>
-            <p>${repo.description || "No description available."}</p>
-          `;
-          repoContainer.appendChild(card);
-        });
-      } catch (err) {
-        console.error("Error fetching repos:", err);
-      }
-    }
-    fetchRepos();
-  </script>
+  <h2>Elsewhere</h2>
+  <ul>
+    <li>
+      <a href="https://github.com/niklasr22">GitHub</a>,
+      <a href="https://x.com/niklas_r22">X</a>,
+      <a href="https://de.linkedin.com/in/niklas-rousset-3a841623b">LinkedIn</a>
+    </li>
+  </ul>
+
+  <footer>
+    <a href="./legal_notice.html">Legal Notice / Impressum</a><br>
+    <a href="./privacy_policy.html">Privacy Policy / Datenschutzerklärung</a>
+  </footer>
 </body>
 
 </html>

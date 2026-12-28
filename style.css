@@ -1,0 +1,92 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --text: #1d1d1f;
+  --muted: #6b6b70;
+  --line: #c9c9ce;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161617;
+    --text: #ececee;
+    --muted: #9c9ca3;
+    --line: #515157;
+  }
+}
+
+body {
+  max-width: 35rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.5 system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  margin: 1.5rem 0 3rem;
+}
+
+h2 {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 3rem 0 1rem;
+}
+
+a {
+  color: inherit;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 1.125rem;
+}
+
+li > a,
+.app a {
+  font-weight: 500;
+}
+
+li p {
+  text-wrap: pretty;
+  margin: 0;
+  color: var(--muted);
+}
+
+.app {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.app img {
+  width: 56px;
+  height: 56px;
+  border-radius: 13px;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08);
+  flex-shrink: 0;
+}
+
+footer {
+  margin-top: 4.5rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
